@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "solo.clipboard",
+  "name": "Clipboard",
+  "version": "1.0.0",
+  "author": "solo",
+  "description": "Clipboard manager button on the bar",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Clipboard",
+    "description": "Open the clipboard history panel from the bar",
+    "category": "Tools",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
